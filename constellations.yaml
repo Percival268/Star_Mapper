@@ -1,0 +1,99 @@
+
+path: C:/Users/sasan/OneDrive/Desktop/New_StarMapper/train/output # Adjust this if your actual dataset root is different!
+train: train/images  # Relative path to training images
+val: val/images      # Relative path to validation images
+test: test/images    # Optional: Relative path to test images (e.g., for final evaluation)
+
+# Number of classes
+nc: 88
+
+# Class names - MUST be in the exact order corresponding to their numerical IDs (0 to 87)
+names:
+  0: Andromeda
+  1: Antlia
+  2: Apus
+  3: Aquarius
+  4: Aquila
+  5: Ara
+  6: Aries
+  7: Auriga
+  8: Boötes
+  9: Caelum
+  10: Camelopardalis
+  11: Cancer
+  12: Canes Venatici
+  13: Canis Major
+  14: Canis Minor
+  15: Capricornus
+  16: Carina
+  17: Cassiopeia
+  18: Centaurus
+  19: Cepheus
+  20: Cetus
+  21: Chamaeleon
+  22: Circinus
+  23: Columba
+  24: Coma Berenices
+  25: Corona Australis
+  26: Corona Borealis
+  27: Corvus
+  28: Crater
+  29: Crux
+  30: Cygnus
+  31: Delphinus
+  32: Dorado
+  33: Draco
+  34: Equuleus
+  35: Eridanus
+  36: Fornax
+  37: Gemini
+  38: Grus
+  39: Hercules
+  40: Horologium
+  41: Hydra
+  42: Hydrus
+  43: Indus
+  44: Lacerta
+  45: Leo
+  46: Leo Minor
+  47: Lepus
+  48: Libra
+  49: Lupus
+  50: Lynx
+  51: Lyra
+  52: Mensa
+  53: Microscopium
+  54: Monoceros
+  55: Musca
+  56: Norma
+  57: Octans
+  58: Ophiuchus
+  59: Orion
+  60: Pavo
+  61: Pegasus
+  62: Perseus
+  63: Phoenix
+  64: Pictor
+  65: Pisces
+  66: Piscis Austrinus
+  67: Puppis
+  68: Pyxis
+  69: Reticulum
+  70: Sagitta
+  71: Sagittarius
+  72: Scorpius
+  73: Sculptor
+  74: Scutum
+  75: Serpens
+  76: Sextans
+  77: Taurus
+  78: Telescopium
+  79: Triangulum
+  80: Triangulum Australe
+  81: Tucana
+  82: Ursa Major
+  83: Ursa Minor
+  84: Vela
+  85: Virgo
+  86: Volans
+  87: Vulpecula
